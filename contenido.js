@@ -78,9 +78,9 @@ const CALENDARIO = {
       intro: "Para calentar, dos preguntas fáciles…",
       reto: {
         tipo: "quiz",
-        preguntas: [ // ✏️ pon vuestras preguntas y respuestas
-          { pregunta: "¿Dónde fue nuestra primera cita?", opciones: ["En el cine", "En una cafetería", "En la playa"], correcta: "En una cafetería" },
-          { pregunta: "¿Qué pedí yo aquel día?", opciones: ["Un café con leche", "Un chocolate", "Un té"], correcta: "Un café con leche" }
+        preguntas: [
+          { pregunta: "¿Dónde fue nuestra primera cita?", opciones: ["En Las Santas Marías", "En Las Malpicas", "En El Rincón"], correcta: "En El Rincón" },
+          { pregunta: "¿Qué marca de cerveza llevé?", opciones: ["Estrella Galicia", "Leffe", "Ambas son correctas"], correcta: "Ambas son correctas" }
         ]
       },
       premio: {
