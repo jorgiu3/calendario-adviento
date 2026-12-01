@@ -79,7 +79,7 @@ const CALENDARIO = {
       reto: {
         tipo: "quiz",
         preguntas: [
-          { pregunta: "¿Dónde fue nuestra primera cita?", opciones: ["En Las Santas Marías", "En Las Malpicas", "En El Rincón"], correcta: "En Las Santas Marías" },
+          { pregunta: "¿Dónde fue nuestra primera cita?", opciones: ["En Las Santas Marías", "En Las Malpicas", "En El Rincón"], correcta: "En El Rincón" },
           { pregunta: "¿Qué marca de cerveza llevé?", opciones: ["Estrella Galicia", "Leffe", "Ambas son correctas"], correcta: "Ambas son correctas" }
         ]
       },
