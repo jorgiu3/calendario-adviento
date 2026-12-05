@@ -132,7 +132,7 @@ const CALENDARIO = {
       dia: 5,
       titulo: "Puzle misterioso",
       intro: "Recompón la foto. Lo que sale es el escondite de hoy.",
-      reto: { tipo: "puzle", foto: "fotos/foto2.svg", piezas: 3 }, // ✏️ foto MUY de cerca del escondite (por ejemplo, la puerta de la lavadora)
+      reto: { tipo: "puzle", foto: "fotos/foto5.jpeg", piezas: 3 }, // ✏️ foto MUY de cerca del escondite (por ejemplo, la puerta de la lavadora)
       premio: {
         carta: "¿Lo has reconocido? Tu regalo está justo ahí 🔍",
         pista: "Pista 5: Cabe en tus dos manos 🤲"
