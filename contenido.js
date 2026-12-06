@@ -141,10 +141,10 @@ const CALENDARIO = {
     {
       dia: 6,
       titulo: "Domingo de pistas",
-      intro: "Descifra el mensaje… y prepárate para buscar un poco más de lo normal.",
+      intro: "Descifra el mensaje para saber dónde está tu regalo de hoy.",
       reto: { tipo: "cifrado", mensaje: "MIRA EN TU BOLSO", desplazamiento: 3 },
       premio: {
-        carta: "Hoy es domingo y hay tiempo: en tu bolso no está el regalo, sino una nota que te lleva a otro sitio… y esa, a otro 🕵️‍♀️",
+        carta: "¡Bien descifrado! 🕵️‍♀️ Corre a mirar en tu bolso: tu regalo de domingo te está esperando 👜",
         pista: "Pista 6: Pesa menos que un gato 🐈"
       }
     },
