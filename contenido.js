@@ -142,9 +142,9 @@ const CALENDARIO = {
       dia: 6,
       titulo: "Domingo de pistas",
       intro: "Descifra el mensaje… y prepárate para buscar un poco más de lo normal.",
-      reto: { tipo: "cifrado", mensaje: "MIRA EN EL HORNO", desplazamiento: 3 },
+      reto: { tipo: "cifrado", mensaje: "MIRA EN TU BOLSO", desplazamiento: 3 },
       premio: {
-        carta: "Hoy es domingo y hay tiempo: en el horno no está el regalo, sino una nota que te lleva a otro sitio… y esa, a otro 🕵️‍♀️",
+        carta: "Hoy es domingo y hay tiempo: en tu bolso no está el regalo, sino una nota que te lleva a otro sitio… y esa, a otro 🕵️‍♀️",
         pista: "Pista 6: Pesa menos que un gato 🐈"
       }
     },
