@@ -403,10 +403,12 @@
       return i < 0 ? ch : ABC[(i + n) % ABC.length];
     }).join("");
     cont.append(el("div", { class: "cifrado-texto", text: cifrado }));
-    const fila1 = el("tr"), fila2 = el("tr");
-    ABC.split("").forEach((ch, i) => { fila1.append(el("td", { text: ABC[(i + n) % ABC.length] })); fila2.append(el("td", { text: ch })); });
-    cont.append(el("div", { class: "rueda" }, el("table", {}, fila1, fila2)));
-    cont.append(el("p", { class: "rueda-ayuda", text: `Cada letra está ${n} posiciones más adelante en el abecedario. Busca la letra de arriba y mira la de abajo.` }));
+    if (reto.ayuda !== false) {
+      const fila1 = el("tr"), fila2 = el("tr");
+      ABC.split("").forEach((ch, i) => { fila1.append(el("td", { text: ABC[(i + n) % ABC.length] })); fila2.append(el("td", { text: ch })); });
+      cont.append(el("div", { class: "rueda" }, el("table", {}, fila1, fila2)));
+      cont.append(el("p", { class: "rueda-ayuda", text: `Cada letra está ${n} posiciones más adelante en el abecedario. Busca la letra de arriba y mira la de abajo.` }));
+    }
     campoRespuesta(cont, reto.respuesta || reto.mensaje, alGanar, { placeholder: "Mensaje descifrado" });
   };
 
