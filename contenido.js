@@ -19,7 +19,8 @@
      "memoria"     Encontrar parejas (fotos o emojis).
      "sopa"        Sopa de letras con vuestras palabras.
      "rasca"       Rasca y gana.
-     "cifrado"     Mensaje secreto con las letras desplazadas.
+     "cifrado"     Mensaje secreto con las letras desplazadas. Pon  ayuda: false
+                   para ocultar la tabla que ayuda a descifrarlo.
      "copos"       Minijuego: atrapa copos de nieve antes de que acabe el tiempo.
      "ahorcado"    Adivina la palabra letra a letra.
      "ordenar"     Toca los recuerdos en orden.
@@ -171,8 +172,8 @@ const CALENDARIO = {
     {
       dia: 9,
       titulo: "Mensaje secreto",
-      intro: "Cada letra está desplazada. Usa la rueda para descifrarlo.",
-      reto: { tipo: "cifrado", mensaje: "BUSCA BAJO EL LAVABO", desplazamiento: 5 },
+      intro: "Cada letra está desplazada. Hoy sin ayuda: ¡descífralo tú sola!",
+      reto: { tipo: "cifrado", mensaje: "BUSCA BAJO EL LAVABO", desplazamiento: 5, ayuda: false },
       premio: {
         carta: "Ya sabes dónde mirar 🚿",
         pista: "Pista 9: Lo vas a querer enseñar a tu madre 😅"
