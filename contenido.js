@@ -203,7 +203,7 @@ const CALENDARIO = {
         elementos: ["Nos conocimos", "Primera cita", "Primer viaje juntos", "Este calendario"] // ✏️ vuestros momentos
       },
       premio: {
-        carta: "Tu regalo está donde guardamos las historias: entre los libros de la estantería 📚",
+        carta: "Tu regalo te espera bajo el árbol de Navidad 🎄",
         pista: "Pista 11: Tiene fechas apuntadas 📅"
       }
     },
