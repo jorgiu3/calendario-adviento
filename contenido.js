@@ -221,7 +221,7 @@ const CALENDARIO = {
       dia: 13,
       titulo: "¿Dónde es esto?",
       intro: "Recompón la foto de un sitio que conoces muy bien.",
-      reto: { tipo: "puzle", foto: "fotos/foto3.svg", piezas: 4 }, // ✏️ foto de un sitio cerca de casa (vuestra cafetería, un parque…)
+      reto: { tipo: "puzle", foto: "fotos/foto13.jpeg", piezas: 4 },
       premio: {
         carta: "Plan de domingo: vamos juntos a este sitio. El regalo lo llevo yo, y te lo doy allí 🚶‍♀️🚶‍♂️",
         pista: "Pista 13: Aparecen sitios en los que hemos estado 🗺️"
